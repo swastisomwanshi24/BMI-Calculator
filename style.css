@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#9d8189;
+    font-family: "Poppins", sans-serif;
+}
+
+.container{
+    width: 30vw;
+    height: 42vh;
+    border-radius: 10px;
+    background-color: #f4acb7;
+    position: relative;
+}
+
+.wt{
+    position: absolute;
+    left:77px;
+    top: 20px;
+}
+
+.wt input{
+    border: none;
+    background-color: #ffe5d9;
+    height: 28px;
+    width: 210px;
+    outline: none;
+    border-radius: 15px;
+    padding: 7px;
+    
+}
+
+input::placeholder{
+    color: #386641;
+}
+
+.ht{
+    position: absolute;
+    left: 77px;
+    top:74px;
+}
+
+.ht input{
+    border: none;
+    background-color: #ffe5d9;
+    height: 28px;
+    width: 210px;
+    outline: none;
+    border-radius: 15px;
+    padding: 7px;
+}
+
+button{
+    position: absolute;
+    left: 80px;
+    top:  130px;
+    border: none;
+    border-radius: 10px;
+    background-color: #386641;
+    color: #f2e8cf;
+    height: 30px;
+    width: 63px;
+}
+
+.calculate{
+    position: absolute;
+    left: 80px;
+    top: 170px;
+    color: #386641;
+}
+
+.fitness{
+    position: absolute;
+    left: 80px;
+    top: 200px;
+    color: #386641;
+}
